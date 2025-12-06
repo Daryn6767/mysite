@@ -1,0 +1,39 @@
+<link rel="stylesheet" href="contacts.css" />
+<section class="contact-form">
+  <div class="container">
+    <h2 class="contact-form__title">Забронируйте свой тур</h2>
+    <p class="contact-form__description">
+      Укажите свои данные — и мы подберём для вас лучший маршрут.
+    </p>
+
+    <form class="contact-form__inner" action="#" method="post">
+      
+      <label class="contact-form__label">
+        <span>Ваше имя</span>
+        <input type="text" name="name" placeholder="Введите имя" class="contact-form__input" required />
+      </label>
+
+      <label class="contact-form__label">
+        <span>Ваш город</span>
+        <input type="text" name="city" placeholder="Например: Алматы" class="contact-form__input" required />
+      </label>
+
+      <label class="contact-form__label">
+        <span>Куда хотите поехать</span>
+        <input type="text" name="destination" placeholder="Например: Нарын, Тянь-Шань" class="contact-form__input" required />
+      </label>
+
+      <label class="contact-form__label">
+        <span>Дата тура</span>
+        <input type="date" name="tour-date" class="contact-form__input" required />
+      </label>
+
+      <label class="contact-form__label">
+        <span>Ваш e-mail</span>
+        <input type="email" name="email" placeholder="name@domain.com" class="contact-form__input" required />
+      </label>
+
+      <button type="submit" class="contact-form__button">Отправить заявку</button>
+    </form>
+  </div>
+</section>
